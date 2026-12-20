@@ -1,1 +1,0 @@
-git ls-files -m -o --exclude-standard | while IFS= read -r f; do git add -- "$f" && git commit -m "remove $f"; done
